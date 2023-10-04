@@ -15,11 +15,11 @@ To solve that problem, we provide three options to you.
 
 Clicking the "menu" button on the right up corner:
 
-![a](./a.png)
+<img width="1233" alt="截屏2023-10-04 13 28 19" src="https://github.com/ayanamists/oh-my-old-tweet/assets/44194981/bd1b4ef3-5421-45f9-a7e3-92be2aa913ad">
 
 Then adjusting the CORS proxy options in the popup menu:
 
-![b](./b.png)
+<img width="1234" alt="截屏2023-10-04 13 31 30" src="https://github.com/ayanamists/oh-my-old-tweet/assets/44194981/447132d2-1eaf-44b8-a771-decdf45861a4">
 
 ## `Cloudflare` mode
 
@@ -32,9 +32,13 @@ If you're using the desktop browser, this mode is best for you. This mode will n
 For example, if you're a chrome user, installing the [Access Control-Allow-Origin - Unblock](https://chrome.google.com/webstore/detail/cors-unblock/lfhmikememgdcahcdlaciloancbhjino/) plugin. Then:
 
 1. Setting the `Mode` to `None`
-    ![c](./c.png)
+    
+<img width="1230" alt="截屏2023-10-04 13 40 57" src="https://github.com/ayanamists/oh-my-old-tweet/assets/44194981/7c48e08b-7697-43ed-a29f-0788c2c5f9e9">
+
 2. Click to enable this plugin
-    ![d](./d.png)
+    
+<img width="325" alt="截屏2023-10-04 13 42 33" src="https://github.com/ayanamists/oh-my-old-tweet/assets/44194981/f345e55b-9e4e-4b09-829c-d0114c14e110">
+
 
 ## `Custom` mode
 
